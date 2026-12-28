@@ -16,7 +16,7 @@ Trang giới thiệu tĩnh responsive dành cho chủ trọ nhỏ, gồm:
 
 ## Giới hạn
 
-Landing và bản web demo mới **không** phải bản thương mại được duyệt để lưu dữ liệu người thuê thật hoặc ảnh CCCD. Bản demo mới dùng dữ liệu hư cấu; đăng ký công khai đang khóa. Tính năng Gemini live tắt, Android offline chưa có nghiệm thu thiết bị thật. Zalo hiện là chia sẻ thủ công, không có Zalo OA tự nhắn hoặc xác nhận ngân hàng. Liên hệ admin có thể trao đổi về chi phí/phạm vi phát triển theo yêu cầu, không cam kết triển khai miễn phí.
+Landing và bản web demo mới **không** phải bản thương mại được duyệt để lưu dữ liệu người thuê thật hoặc ảnh CCCD. Bản demo mới dùng dữ liệu hư cấu; đăng ký công khai đang khóa. Tính năng Gemini live tắt, Android beta5 đã QA trên máy thật và mở dùng thử có giám sát giới hạn (chưa thương mại/store). Zalo hiện là chia sẻ thủ công, không có Zalo OA tự nhắn hoặc xác nhận ngân hàng. Liên hệ admin có thể trao đổi về chi phí/phạm vi phát triển theo yêu cầu, không cam kết triển khai miễn phí.
 
 Trang không sử dụng tracker/analytics cookie. Thông báo quyền riêng tư nêu rõ Zalo là dịch vụ bên ngoài.
 
@@ -31,3 +31,7 @@ QA cần thiết khi thay đổi: HTML/CSS/JS không lỗi, phát/tạm dừng/c
 ## Cập nhật 06/11/2026
 
 Bổ sung mục bản hiện tại, hướng dẫn nút “Mở bản dùng thử”, phân biệt web demo/Android và nhận diện MESFlow. Giữ link demo gốc vì /dung-thu chưa có trên runtime. Giá thương mại chưa công bố. Thông tin quảng bá phải dựa trên tính năng thực tế, chia sẻ Zalo và xác nhận ngân hàng vẫn thủ công.
+
+## Cập nhật 28/12/2026
+
+Đưa Android beta5 `1.0.0-beta.5` (versionCode 6) lên landing cho 1–2 chủ trọ dùng thử có giám sát: nút tải `downloads/so-tro-offline-v1-beta5-vc6-debug.apk` (SHA256 `a4f078c931fff885a69b90d36f4f4458aad411ae13e76916287bc5c8825bf356`) và hướng dẫn `downloads/huong-dan-dung-thu-beta5.pdf`. Ghi rõ chạy song song sổ giấy tháng đầu, sao lưu mỗi tuần, quên PIN/mật khẩu sao lưu không khôi phục được, chưa thương mại/Google Play, chưa quyết toán cọc/VietQR-Zalo tự động, liên hệ Zalo 0942 591 888 trước khi cài. Web demo giữ nguyên.
